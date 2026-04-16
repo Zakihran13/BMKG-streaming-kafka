@@ -1,0 +1,16 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+__pycache__
+
+# Ignore dependency folders
+node_modules/
+venv/
+
+# Ignore sensitive environment variables
+.env
+
+# Ignore build outputs
+dist/
+build/
+*.log
